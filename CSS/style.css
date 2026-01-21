@@ -1,0 +1,905 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+*{
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.border{
+    border: 1px solid black;
+}
+
+.flex-row{
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-col{
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-20{
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+}
+
+.grid-33{
+    display: grid;
+    grid-template-columns: 33.33% 33.33% 33.33%;
+}
+
+.grid-50{
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.grid-100{
+    display: grid;
+    grid-template-columns: 100%;
+}
+
+.width100{
+    width: 100%;
+}
+
+section{
+    scroll-margin-top: 6em;
+}
+
+/*HEADER*/
+
+.header{
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    background-color: white;
+    height: 6em;
+}
+
+.header a{
+    text-decoration: none;
+}
+
+.logo{
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.logo img{
+    width: 70px;
+}
+
+.brand{
+    align-items: flex-start;
+    margin: 0;
+    width: 200px;
+}
+
+.brand h1{
+    margin-bottom: 0px;
+    color: rgb(24, 67, 158);
+}
+
+.header-menu{
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand p{
+    margin-top: 0px;
+}
+
+.header-menu a{
+    color: black;
+    font-size: 1.1em;
+    transition: 0.2s;
+}
+
+.header-menu a:hover{
+    color: rgb(24, 67, 158);
+    transition: 0.2s;
+}
+
+.button{
+    background-color: rgb(24, 67, 158);
+    padding: 12px;
+    border-radius: 100px;
+    margin: 10px;
+    transition: 0.2s;
+}
+
+.button a{
+    color: white;
+}
+
+.button:hover{
+    background-color: rgb(24, 67, 158, 0.8);
+    transition: 0.2s;
+}
+
+/*MAIN*/
+
+.main{
+    height: 100%
+}
+
+.firstpanel{
+    background-image: url('/assets/images/catamaran.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 80vh;
+}
+
+.welcome{
+    grid-column: 1/2;
+}
+
+.welcome h2{
+    font-size: 100px;
+    padding: 15px;
+    margin-bottom: 0px;
+    text-align: left;
+    color: white;
+}
+
+.welcome span{
+    color: rgb(140, 166, 223);
+}
+
+.welcome p{
+    margin: 20px;
+    margin-top: 0px;
+    font-size: 25px;
+    text-align-last: left;
+    color: white;
+}
+
+.booknow{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    justify-content:center;
+    align-items: center;
+    margin-bottom: 3em;
+}
+
+.booknow a{
+    color:  rgb(24, 67, 158);
+    background-color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+
+.booknow a:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: 0.3s;
+}
+
+.about{
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+.about div{
+    height: 100%;
+}
+
+.about h2{
+    color: rgb(107, 140, 212);
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.about span{
+    color: rgb(24, 67, 158);
+}
+
+.about p{
+    margin: 2em;
+    font-size: 30px;
+    color: rgb(24, 67, 158);
+    text-align: center;
+}
+
+.about img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.img-response img{
+        object-position: right;
+    }
+
+.award{
+    background-color:rgb(24, 67, 158);
+}
+
+.award-icons{
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    grid-column: 1/3;
+}
+
+.award-icons img{
+    width: 140px;
+}
+
+.thnks{
+    grid-column: 3/6;
+    padding: 10px;
+}
+
+.thnks h2, 
+.thnks h3{
+    color:  white;
+}
+
+.thnks p{
+    font-size: 20px;
+    margin-right: 50px;
+    text-align: start;
+    color: rgb(144, 166, 214);
+}
+
+.award-img{
+    grid-column: 1/6;
+    padding: 20px;
+    height: 300px;
+}
+
+.award-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.tripadvisor{
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(185, 201, 236);
+    height: 15em;
+}
+
+
+.tripadvisor img{
+    height: 100%;
+    margin: 50px;
+}
+
+.tripadvisor h4{
+    color: rgb(107, 140, 212);
+    font-size: 1.5em;
+}
+
+.tripadvisor h2{
+    color:  rgb(24, 67, 158);
+    font-size: 2em;
+}
+
+.tripadvisor p{
+    font-size: 1.2em;
+}
+
+.tripadvisor a{
+    color:  rgb(24, 67, 158);
+}
+
+.philosophy{
+    width: 100%;
+    height: 400px;
+    margin: 80px 0px;
+    align-items: center;
+    justify-content: center;
+}
+
+.values{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.values h3{
+    color:  rgb(24, 67, 158);
+    font-size: 2em;
+}
+
+.values span{
+    color: rgb(107, 140, 212);
+}
+
+.values p{
+    color:  rgb(24, 67, 158);
+    font-size: 50px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.phil-feature{
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.feature h3{
+    color:  rgb(107, 140, 212);
+    text-align: center;
+    font-size: 20px;
+}
+
+.feature p{
+    color:  rgb(24, 67, 158);
+    text-align: center;
+    font-size: 20px;
+}
+
+.bases{
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(185, 201, 236);
+}
+
+.bases-head{
+    align-items: center;
+    justify-content: center;
+}
+
+.bases-head h2{
+    color: rgb(91, 129, 211);
+    font-size: 3em;
+    margin: 2em;
+}
+
+.bases-head span{
+    color: rgb(24, 67, 158);
+}
+
+.bases-head p{
+    font-size: 1.7em;
+    text-align: center;
+    margin: 70px;
+    color: rgb(24, 67, 158);
+}
+
+.locations{
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+    padding: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.locations div{
+    width: 400px;
+    height: 400px;
+    position: relative;
+    overflow: hidden ;
+    border-radius: 100px;
+}
+
+.locations img{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: block;    
+}
+
+.locations div a{
+    width: 100%;
+    height: 100px;
+    position: absolute;
+
+    background-color: rgb(24, 67, 158);
+    bottom: 0;
+    left: 0;
+
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    text-decoration: none;
+
+    overflow: hidden;
+
+    justify-content: center;
+    align-items: center;  
+}
+
+.locations div a:hover{
+    background-color: rgb(24, 67, 158, 0.6);
+}
+
+.fleet-header{
+    justify-content: center;
+    align-items: center;
+}
+
+.fleet-header h2{
+    color: rgb(91, 129, 211);
+    font-size: 2.7em;
+}
+
+.fleet-header span{
+    color: rgb(24, 67, 158);
+}
+
+.fleet-header p{
+    color: rgb(107, 140, 212);
+    font-size: 1.5em;
+    text-align: center;
+}
+
+.fleet-cards{
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 10px;
+    padding: 10px;
+    min-width: 0;
+    scroll-behavior: smooth;
+}
+
+.fleet-boat{
+    flex: 0 0 auto;
+    padding: 5px;
+    gap: 2px;
+    width: 20em;
+    height: 30em;
+    align-items: center;
+    border-radius: 10px;
+    background-color:rgb(72, 105, 158);
+}
+
+.fleet-boat h3{
+    color: white;
+    font-size: 1.9em;
+}
+
+.fleet-boat h4{
+    color: white;
+    font-size: 1.2em;
+}
+
+.fleet-boat img{
+    width: 100%;
+
+    overflow: hidden;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+}
+
+.fleet-boat a{
+    text-decoration: none;
+    background-color: rgb(24, 67, 158);
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+    font-size: 1.2em;
+}
+
+.fleet-boat a:hover{
+    background-color: rgb(24, 67, 158, 0.7);
+    transition: 0.3s;
+}
+
+.contact-header{
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-header h2{
+    color: rgb(91, 129, 211);
+    font-size: 2em;
+    margin: 2em;
+    grid-column: 1/2;
+    text-align: center;
+}
+
+.contact-header span{
+    color: rgb(24, 67, 158);
+}
+
+.contact-header p{
+    color: rgb(24, 67, 158);
+    font-size: 1.5em;
+    grid-column: 1/2;
+    text-align: center;
+}
+
+.contact-form{
+    height: 100%;
+    background-image: url('/assets/images/cruise.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 80vh;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-form fieldset{
+    border-radius: 10px;
+    padding: 2em;
+    background-color: rgba(24, 66, 158, 0.1);
+}
+
+.contact-form legend{
+    font-size: 20px;
+    color: rgb(24, 67, 158);
+}
+
+.contact-form label{
+    font-size: 1.2em;
+    color: rgb(24, 67, 158);
+}
+
+.contact-form input, textarea{
+    width: 100%;
+    margin-top: 5px;
+    background-color: rgba(109, 140, 206, 0.2);
+    border: none;
+}
+
+.contact-form button{
+    width: 100%;
+    padding: 3px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    background-color: rgb(24, 67, 158, 0.9);
+    color: white;
+}
+
+.contact-form p{
+    color: white;
+    font-size: 1.5em;
+    font-style: italic;
+}
+
+/*FOOTER*/
+
+.footer{
+    background-color:  rgb(24, 67, 158);
+}
+
+.footer-menu{
+    align-items: normal;
+    justify-content: space-evenly;
+    width: 100%;
+    padding-top: 2em;
+}
+
+.footer-menu nav{
+    justify-content: center;
+}
+
+.footer-logo img{
+    width: 90px;
+}
+
+.footer-menu h3{
+    color:  rgb(171, 184, 212);
+}
+
+.footer-menu a{
+    text-decoration: none;
+    color:  rgb(171, 184, 212);
+    transition: 0.3s;
+}
+
+.footer-menu a:hover{
+    color: rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+}
+
+.social{
+    align-items: center;
+    justify-content:flex-end;
+    gap: 40px;
+    padding-right: 3em;
+}
+
+.social img{
+    width: 30px;
+}
+
+.copyright{
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.copyright a{
+    text-decoration: none;
+    color: black;
+}
+
+/*MEDIA-RESPONSIVE*/
+
+@media (max-width:1200px){
+/*ABOUT*/
+    .about h2{ font-size: 2em; }
+
+    .about p{ font-size: 25px; }
+
+    .about img{
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .img-response img{ object-position: right; }
+/*AWARDS*/
+     .award-icons img{ width: 120px; }
+/*TRIPADVISOR*/
+    .tripadvisor h4{ font-size: 1.2em; }
+
+    .tripadvisor h2{ font-size: 1.6em; }
+
+    .tripadvisor { padding: 20px;}
+}
+
+@media (max-width: 990px){
+/*HEADER*/
+    .header{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        transition: 0.3s;
+    }
+/*ABOUT*/
+     .about{
+        display: grid;
+        grid-template-columns: 100%;
+    }
+
+    .grid-1{order:1}
+    .grid-2{order:2}
+    .grid-3{order:4}
+    .grid-4{order:3}
+/*AWARDS*/
+     .award-icons img{ width: 100px; }
+/*TRIPADVISOR*/
+     .tripadvisor{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .tripadvisor img{ display: none; }
+
+    .tripadvisor h4{
+        font-size: 1em;
+        text-align: center;
+    }
+
+    .tripadvisor h2{
+        font-size: 1.4em;
+        text-align: center;
+    }
+
+    .tripadvisor p{
+        font-size: 1em;
+        text-align: center;
+    }
+/*PHILOSOPHY*/
+    .values p{ font-size: 40px; }
+
+    .feature h3, .feature p{ font-size: 18px; }
+/*BASES*/
+    .bases-head h2{
+        font-size: 1.8em;
+        transition: 0.3s;
+    }
+
+    .bases-head p{
+        font-size: 1.8em;
+        transition: 0.3s;
+    }
+
+    .locations div{
+        width: 300px;
+        height: 300px;
+        transition: 0.3s;
+    }
+
+    .locations div a{
+        font-size: 25px;
+        transition: 0.3s;
+    }
+/*FLEET*/
+    .fleet-header h2{
+        font-size: 2em;
+        transition: 0.3s;
+    }
+
+    .fleet-header p{
+        font-size: 1.4em;
+        transition: 0.3s;
+    }
+
+    .fleet-boat{
+        width: 18em;
+        height: 25em;
+    }
+/*CONTACT*/
+    .contact{
+        display: grid;
+        grid-template-columns: 100%;
+    }
+
+}
+
+@media (max-width: 770px){
+/*HEADER*/
+    .header-menu{ display: none; }
+
+    .welcome h2{ font-size: 50px; }
+
+    .welcome p{ font-size: 18px; }
+
+    .booknow a{ font-size: 18px; }
+/*FIRSTPANEL*/
+    .welcome h2{ font-size: 80px; }
+
+    .welcome p{ font-size: 20px; }
+
+    .booknow a{ font-size: 20px; }
+/*AWARDS*/
+     .award{
+        display: grid;
+        grid-template-columns: 100%;
+    }
+
+    .award-icons{ grid-column: 1/2; }
+
+    .thnks{ grid-column: 1/2; }
+/*PHILOSOPHY*/
+    .values p{ font-size: 30px; }
+
+    .values h3{ font-size: 1.4em; }
+
+    .phil-feature{
+        display: flex;
+        flex-direction: column;
+    }
+/*BASES*/
+    .bases-head h2{
+        font-size: 1.5em;
+        transition: 0.3s;
+    }
+
+    .bases-head p{
+        font-size: 1.3em;
+        transition: 0.3s;
+    }
+/*FLEET*/
+    .fleet-header h2{ font-size: 1.7em; }
+
+    .fleet-header p{ font-size: 1.2em; }
+
+    .fleet-boat img{ visibility: hidden; }
+
+    .boat1{
+        background-image: url(/assets/images/Rivale.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .boat2{
+        background-image: url(/assets/images/Chranchi.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .boat3{
+        background-image: url(/assets/images/Axopar.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .boat4{
+        background-image: url(/assets/images/Bali\ 5.2.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .boat5{
+        background-image: url(/assets/images/Lagoon.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .boat6{
+        background-image: url(/assets/images/Odyssey.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+/*FOOTER*/
+    .footer-logo{ display: none; }
+
+    .social{
+        justify-content: center;
+        transition: 0.3s
+    }
+
+    .footer-menu{
+        display: grid;
+        grid-template-columns: 50% 50%;
+        margin:10px;
+    }
+
+    .footer-menu div{ align-items: center; }
+
+    .copyright{
+        display: grid;
+        grid-template-columns: 50% 50%;
+    }
+
+}
+
+@media (max-width: 490px){
+/*FIRSTPANEL*/
+    .welcome h2{ font-size: 50px; }
+
+    .welcome p{
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .booknow a{ font-size: 18px; }
+/*ABOUT*/
+    .about h2{ font-size: 1.5em; }
+
+    .about p{ font-size: 20px; }
+/*PHILOSOPHY*/
+    .values p{ font-size:20px; }
+
+    .values h3{ font-size: 1.2em; }
+
+/*FLEET*/
+    .fleet-header h2{ font-size: 1.5em; }
+
+    .fleet-header p{ 
+        font-size: 1em; 
+        padding: 20px;
+    }
+
+    .fleet-boat{
+        width: 10em;
+        height: 22em;
+    }
+/*CONTACT*/
+    .contact-header h2{ font-size: 1.5em; }
+
+    .contact-header p{ font-size: 1.2em; }
+}
