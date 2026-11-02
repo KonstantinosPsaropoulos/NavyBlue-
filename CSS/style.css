@@ -6,7 +6,15 @@ body, html{
 
 *{
     box-sizing: border-box;
-    transition: 0.3s;
+}
+
+:root{
+    --navy: rgb(24, 67, 158);
+    --navy-rgb: 24, 67, 158;
+    --navy-mid: rgb(72, 106, 158);
+    --navy-tint: rgba(24, 66, 158, 0.1);
+    --sky: rgb(185, 201, 236);
+    --blue-soft: rgb(55, 100, 190);
 }
 
 /*LAYOUT - FLEX*/
@@ -182,7 +190,7 @@ body, html{
 }
 
 .height-100{
-    height: 100%
+    height: 100%;
 }
 
 .height-25{
@@ -321,51 +329,24 @@ section{
     scroll-margin-top: 6em;
 }
 
+.philosophy{
+    min-height: 400px;
+}
+
 /*DECOR*/
 
-.bgcolor-white{
-    background-color: white;
-}
+.bgcolor-white{ background-color: white; }
+.bgcolor-navydark{ background-color: var(--navy-tint); }
+.bgcolor-navy2{ background-color: var(--navy-mid); }
+.bgcolor-lightnavy{ background-color: var(--sky); }
+.bgcolor-navy{ background-color: var(--navy); }
 
-.bgcolor-navydark{
-    background-color: rgba(24, 66, 158, 0.1);
-}
-
-.bgcolor-navy2{
-    background-color:rgb(72, 105, 158);
-}
-
-.bgcolor-lightnavy{
-    background-color: rgb(185, 201, 236);
-}
-
-.bgcolor-navy{
-    background-color: rgb(24, 67, 158);
-}
-
-.color-navy{
-    color: rgb(24, 67, 158);
-}
-
-.color-lightnavy{
-    color: rgb(140, 166, 223);
-}
-
-.color-lightnavy2{
-    color: rgb(91, 129, 211);
-}
-
-.color-lightnavy3{
-    color:  rgb(171, 184, 212);
-}
-
-.color-black{
-    color: black;
-}
-
-.color-white{
-    color: white;
-}
+.color-navy{ color: var(--navy); }
+.color-lightnavy,
+.color-lightnavy2,
+.color-lightnavy3{ color: var(--blue-soft); }
+.color-black{ color: black; }
+.color-white{ color: white; }
 
 .radius-100{
     border-radius: 100px;
@@ -388,14 +369,14 @@ section{
 }
 
 .firstpanel{
-    background-image: url('/assets/images/catamaran.jpg');
+    background-image: url('../assets/images/catamaran.jpg');
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 .contact-form{
-    background-image: url('/assets/images/cruise.jpg');
+    background-image: url('../assets/images/cruise.jpg');
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -444,7 +425,7 @@ section{
 }
 
 .font-size-100{
-    font-size: 100px;
+    font-size: clamp(2.5rem, 8vw, 6.25rem);
 }
 
 .font-size-30{
@@ -499,7 +480,14 @@ section{
     font-style: italic;
 }
 
-/*RESPONSIVE*/
+.disclaimer{
+    font-size: 0.85em;
+    color: rgb(90, 90, 90);
+    padding: 10px 20px 20px;
+    margin: 0;
+}
+
+/*INTERACTIONS*/
 
 .trans-02{
     transition: 0.2s;
@@ -509,34 +497,19 @@ section{
     scroll-behavior: smooth;
 }
 
-.header-menu a:hover{
-    color: rgb(24, 67, 158);
-    transition: 0.2s;
-}
+.header-menu a:hover{ color: var(--navy); }
 
-.button:hover{
-    background-color: rgb(24, 67, 158, 0.8);
-    transition: 0.2s;
-}
+.button:hover{ background-color: rgba(var(--navy-rgb), 0.8); }
 
-.booknow a:hover{
-    background-color: rgba(255, 255, 255, 0.9);
-    transition: 0.2s;
-}
+.locations div a:hover{ background-color: rgba(var(--navy-rgb), 0.6); }
 
-.locations div a:hover{
-    background-color: rgb(24, 67, 158, 0.6);
-}
+.fleet-boat a:hover{ background-color: rgba(var(--navy-rgb), 0.7); }
 
-.fleet-boat a:hover{
-    background-color: rgb(24, 67, 158, 0.7);
-    transition: 0.3s;
-}
+.footer-menu a:hover{ color: var(--navy); }
 
-.footer-menu a:hover{
-    color: rgba(255, 255, 255, 0.8);
-    transition: 0.3s;
-}
+.fleet-cards{ scroll-snap-type: x mandatory; }
+.fleet-boat{ scroll-snap-align: start; }
+
 /*OBJECT*/
 
 .object-position-center{
@@ -561,6 +534,15 @@ section{
 
 /*MEDIA-RESPONSIVE*/
 
+.menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: rgb(24,67,158);
+    cursor: pointer;
+}
+
 @media (max-width:1200px){
 /*ABOUT*/
     .about h2{ font-size: 2em; }
@@ -576,7 +558,7 @@ section{
 /*AWARDS*/
      .award-icons img{ width: 120px; }
 /*TRIPADVISOR*/
-    .tripadvisor h4{ font-size: 1.2em; }
+    .tripadvisor .eyebrow{ font-size: 1.2em; }
 
     .tripadvisor h2{ font-size: 1.6em; }
 
@@ -591,6 +573,7 @@ section{
         height: auto;
         transition: 0.3s;
     }
+
 /*ABOUT*/
      .about{
         display: grid;
@@ -611,7 +594,7 @@ section{
 
     .tripadvisor img{ display: none; }
 
-    .tripadvisor h4{
+    .tripadvisor .eyebrow{
         font-size: 1em;
         text-align: center;
     }
@@ -675,13 +658,25 @@ section{
 
 @media (max-width: 770px){
 /*HEADER*/
+    .header{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .menu-toggle{ display: block;}
+
     .header-menu{ display: none; }
 
-    .welcome h2{ font-size: 50px; }
+    .header-menu.open{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding-bottom: 10px;
+    }
 
-    .welcome p{ font-size: 18px; }
-
-    .booknow a{ font-size: 18px; }
 /*FIRSTPANEL*/
     .welcome h2{ font-size: 80px; }
 
@@ -700,7 +695,7 @@ section{
 /*PHILOSOPHY*/
     .values p{ font-size: 30px; }
 
-    .values h3{ font-size: 1.4em; }
+    .values h2{ font-size: 1.4em; }
 
     .phil-feature{
         display: flex;
@@ -724,52 +719,52 @@ section{
     .fleet-boat img{ visibility: hidden; }
 
     .boat1{
-        background-image: url(/assets/images/Rivale.jpg);
+        background-image: url(../assets/images/Rivale.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat2{
-        background-image: url(/assets/images/Chranchi.jpg);
+        background-image: url(../assets/images/Chranchi.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat3{
-        background-image: url(/assets/images/Axopar.jpg);
+        background-image: url(../assets/images/Axopar.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat4{
-        background-image: url(/assets/images/Bali\ 5.2.jpg);
+        background-image: url(../assets/images/Bali\ 5.2.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat5{
-        background-image: url(/assets/images/Lagoon.jpg);
+        background-image: url(../assets/images/Lagoon.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat6{
-        background-image: url(/assets/images/Odyssey.png);
+        background-image: url(../assets/images/Odyssey.png);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
+    
 /*FOOTER*/
     .footer-logo{ display: none; }
 
     .social{
         justify-content: center;
-        transition: 0.3s
     }
 
     .footer-menu{
@@ -789,7 +784,6 @@ section{
 
 @media (max-width: 490px){
 /*FIRSTPANEL*/
-    .welcome h2{ font-size: 50px; }
 
     .welcome p{
         font-size: 18px;
@@ -804,7 +798,7 @@ section{
 /*PHILOSOPHY*/
     .values p{ font-size:20px; }
 
-    .values h3{ font-size: 1.2em; }
+    .values h2{ font-size: 1.2em; }
 
 /*FLEET*/
     .fleet-header h2{ font-size: 1.5em; }
