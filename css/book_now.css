@@ -1,0 +1,98 @@
+.booking {
+    max-width: 720px;
+    margin: 3rem auto; /* πάνω/κάτω περιθώριο και κεντράρισμα οριζόντια (auto) */
+    padding: 0 1.25rem; /* εσωτερικό περιθώριο αριστερά/δεξιά για μικρές οθόνες */
+}
+
+.booking-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.booking-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem; 
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(24, 67, 158, 0.08);
+    border: 1px solid rgba(24, 67, 158, 0.12);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #18439e;
+}
+
+.capacity-hint {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.booking-form select, .booking-form input, .booking-form textarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box; /* Το padding και το border μετριούνται μέσα στο width: 100% */
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-form select:focus, .booking-form input:focus, .booking-form textarea:focus {
+    outline: none; /* Αφαιρεί το προεπιλεγμένο outline του browser */
+    border-color: #18439e;
+    box-shadow: 0 0 0 3px rgba(24, 67, 158, 0.15);
+}
+
+.booking-submit {
+    margin-top: 0.5rem;
+    padding: 0.9rem 1.25rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #18439e;
+    color: #ffffff;
+    font-size: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.booking-submit:hover:not(:disabled) {
+    opacity: 0.92;
+}
+
+.booking-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.booking-feedback {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    background-color: #fee2e2;
+    color: #991b1b;
+    font-size: 0.95rem;
+}
+
+.booking-confirmation {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: #eff6ff;
+    border: 1px solid #93c5fd;
+    color: #1e3a8a;
+}

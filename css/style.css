@@ -77,6 +77,9 @@ body, html{
     align-items: normal;
 }
 
+.border{
+    border: 1px, solid, black;
+}
 /*LAYOUT - GRID*/
 
 .grid-20{
@@ -678,7 +681,6 @@ section{
     }
 
 /*FIRSTPANEL*/
-    .welcome h2{ font-size: 80px; }
 
     .welcome p{ font-size: 20px; }
 
@@ -719,42 +721,42 @@ section{
     .fleet-boat img{ visibility: hidden; }
 
     .boat1{
-        background-image: url(../assets/images/Rivale.jpg);
+        background-image: url(../assets/images/rivale-56.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat2{
-        background-image: url(../assets/images/Chranchi.jpg);
+        background-image: url(../assets/images/cranchi-m44.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat3{
-        background-image: url(../assets/images/Axopar.jpg);
+        background-image: url(../assets/images/axopar-29.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat4{
-        background-image: url(../assets/images/Bali\ 5.2.jpg);
+        background-image: url(../assets/images/bali-52.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat5{
-        background-image: url(../assets/images/Lagoon.jpg);
+        background-image: url(../assets/images/lagoon-42.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
     }
 
     .boat6{
-        background-image: url(../assets/images/Odyssey.png);
+        background-image: url(../assets/images/sun-odyssey-350.png);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;

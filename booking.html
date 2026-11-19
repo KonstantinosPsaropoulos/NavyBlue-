@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NavyBlue offers private yacht and catamaran cruises in Greece and Spain. Choose your boat, pick your route and sail in comfort.">
+    <meta name="theme-color" content="#18439e">
+    <meta property="og:title" content="NavyBlue – Private Yacht Cruises in Greece & Spain">
+    <meta property="og:description" content="Your private escape, your NavyBlue. Tailor-made yacht cruises across the Mediterranean.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/catamaran.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/book_now.css">
+    <link rel="icon" href="assets/logo/logo.png">
+    <title>Book your cruise - NavyBlue</title>
+</head>
+<body>
+    <header class="header flex-row just-between align-center pos-sticky index-1000 top0 bgcolor-white height-6em">
+        <div class="logo flex-row just-center align-center gap10 pad10">
+            <a class="txt-decor-no" href="index.html"><img class="width70" src="assets/logo/logo.png" alt="NavyBlue logo"> </a>
+            <div class="brand flex-col align-start marg-0 width200">
+                <p class="marg-bot-0 color-navy font-size-2em font-weight-bold">NavyBlue</p>
+                <p class="marg-top-0">Private Cruises</p>
+            </div>   
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">&#9776;</button>
+        <nav id="main-menu" class="header-menu flex-row just-end align-center gap15" aria-label="Main">
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#home">Home</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#about">About Us</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#philosophy">Our Philosophy</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#awards">Awards</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#fleet">Fleet</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#bases">Bases</a>
+            <a class="txt-decor-no color-black font-size-1em trans-02" href="index.html#contact">Contact</a>
+        </nav>
+        <div class="button bgcolor-navy pad12 marg-10 radius-100 trans-02">
+            <a class="txt-decor-no color-white" href="booking.html">Book now</a>
+        </div>
+    </header>
+    <main>
+        <section class="booking">
+            <div class="booking-header">
+                <h1 class="color-navy">Book your cruise</h1>
+                <p class="color-navy">Tell us about your trip and we will get back to you within 24 hours.</p>
+            </div>
+            
+            <form id="booking-form" class="booking-form" method="post">
+
+                <div class="form-group">
+                    <label for="boat">Boat</label>
+                    <select name="boat" id="boat" required>
+                        <option value="">Choose a boat</option>
+                        <optgroup label="Speedboats">
+                            <option value="pure-bliss" data-capacity="10">Pure Bliss - Rivale 56'</option>
+                            <option value="serenity" data-capacity="8">Serenity - Cranchi M44</option>
+                            <option value="vortex" data-capacity="6">Vortex - Axopar 29</option>
+                        </optgroup>
+                        <optgroup label="Catamarans">
+                            <option value="aegean-pearl" data-capacity="14">Aegean Pearl - Bali 5.2</option>
+                            <option value="harmony" data-capacity="10">Harmony - Lagoon 42</option>
+                        </optgroup>
+                        <optgroup label="Sailing boats">
+                            <option value="calypso" data-capacity="6">Calypso - Sun Odyssey 350</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="base">Departure base</label>
+                    <select name="base" id="base" required>
+                        <option value="">Choose a base</option>
+                        <option value="chalkidiki">Chalkidiki</option>
+                        <option value="corfu">Corfu</option>
+                        <option value="mallorca">Mallorca</option>
+                        <option value="crete">Crete</option>
+                        <option value="zakynthos">Zakynthos</option>
+                        <option value="marbella">Marbella</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of guests <span id="capacity-hint" class="capacity-hint"></span></label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" value="2" required> 
+                </div>
+
+                <div class="form-group">
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="full_name" autocomplete="name" placeholder="e.g. Nikos Papadopoulos" required> 
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-email">Email</label>
+                    <input type="email" id="booking-email" name="email" autocomplete="email" placeholder="name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone (optional)</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+30 690 000 0000">
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Special requests (optional)</label>
+                    <textarea name="notes" id="notes" rows="4" placeholder="Preferred rout, catering, celebration, transfer requests..."></textarea>
+                </div>
+
+                <div id="booking-feedback" class="booking-feedback" role="alert" hidden></div>
+
+                <button type="submit" class="booking-submit">Request booking</button>
+            </form>
+
+            <div id="booking-confirmation" class="booking-confirmation" role="status" hidden></div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-menu flex-row align-normal just-even width100 pad-top-2em">
+            <div class="footer-logo flex-col width90">
+                <img loading="lazy" src="assets/logo/logo.png" alt="NavyBlue logo">
+                <h2>NavyBlue</h2>
+            </div>
+            <div class="flex-col">
+                <h3 class="color-lightnavy3">Locations</h3>
+                <nav class="flex-col just-center">
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=corfu">Corfu</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=mallorca">Mallorca</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=chalkidiki">Chalkidiki</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=zakynthos">Zakynthos</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=crete">Crete</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="booking.html?base=marbella">Marbella</a>
+                </nav>
+            </div>
+            <div class="flex-col">
+                <h3 class="color-lightnavy3">Services</h3>
+                 <nav class="flex-col just-center">
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Private Cruises</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Yacht charters</a>
+                </nav>
+            </div>
+            <div class="flex-col">
+                <h3 class="color-lightnavy3">The Company</h3>
+                <nav class="flex-col just-center">
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="index.html#about">Our story</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Ethical Luxury</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="index.html#awards">Awards</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Careers</a>
+                </nav>
+            </div>
+            <div class="flex-col">
+                <h3 class="color-lightnavy3">Useful</h3>
+                <nav class="flex-col just-center">
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Blog</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Weather forecast</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Partners' area</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Gallery</a>
+                </nav>
+            </div>
+            <div class="flex-col">
+                <h3 class="color-lightnavy3">Connect</h3>
+                <nav class="flex-col just-center">
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="mailto:info@example.com">info@example.com</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="tel:+30231004444">Tel:+30 231 00 4444</a>
+                    <a class="color-lightnavy3 txt-decor-no trans-02" href="#">Locations' contact info</a>
+                </nav>
+            </div>
+        </div>
+        <div class="social flex-row width100 align-center just-end gap40 pad-right-3em">
+            <a href="https://www.facebook.com"><img loading="lazy" class="width30" src="assets/icons/facebook.png" alt="facebook"></a>
+            <a href="https://www.instagram.com"><img loading="lazy" class="width30" src="assets/icons/instagram.png" alt="Instagram"></a>
+            <a href="https://www.linkedin.com/"><img loading="lazy" class="width30" src="assets/icons/linkedin-big-logo.png" alt="Linked In"></a>
+            <a href="https://www.tripadvisor.com/"><img loading="lazy" class="width30" src="assets/icons/tripadvisor.png" alt="Trip Advisor"></a>
+        </div>
+        <div class="copyright flex-row width100 align-center just-even">
+            <p>&copy; NavyBlue</p>
+            <a class="txt-decor-no color-black" href="#">Terms & Conditions</a>
+            <a class="txt-decor-no color-black" href="#">Cookies Policy</a>
+            <a class="txt-decor-no color-black" href="#">Privacy and Data Protection Policy</a>
+        </div>
+        <p class="disclaimer txt-align-center">
+            NavyBlue is a fictional company created for educational purposes.
+            Awards, reviews and contact details are placeholders.
+        </p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/booking.js" defer></script>
+</body>
+</html>
